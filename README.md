@@ -9,7 +9,7 @@ I work with customers every day and enjoy turning what I learn from them into sm
 | | Project | What it is |
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/Sizanul/cn-runner-showcase/main/logo.png" width="48"> | **[CN Runner](https://github.com/Sizanul/cn-runner-showcase)** | A 3D cube runner game for CubeNation's customers: 100 levels, endless mode, Android app and web version |
-| <img src="https://raw.githubusercontent.com/Sizanul/teamshelf-showcase/main/logo.svg" width="48"> | **[TeamShelf](https://github.com/Sizanul/teamshelf-showcase)** | A team workspace where files and AI-made pages are shared, commented on, approved and versioned in one place |
+| <img src="https://raw.githubusercontent.com/Sizanul/dekhi-showcase/main/logo.svg" width="48"> | **[Dekhi](https://github.com/Sizanul/dekhi-showcase)** | A team workspace where files and AI-made pages are shared, commented on, approved and versioned in one place |
 
 ### What I do
 
