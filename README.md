@@ -1,6 +1,6 @@
 ## Hi, I'm Sizanul Islam 👋
 
-**Customer Success Officer at CubeNation** · BBA (Finance), BUBT, CGPA 4.00 · Dhaka, Bangladesh
+**Customer Experience Officer at CubeNation** · BBA (Finance), BUBT, CGPA 4.00 · Dhaka, Bangladesh
 
 I work with customers every day and enjoy turning what I learn from them into small, useful products, built with the help of AI (Claude).
 
