@@ -14,7 +14,7 @@ I work with customers every day and enjoy turning what I learn from them into sm
 ### What I do
 
 - **Building with AI:** I've built a 3D game (CN Runner) and a team workspace (Dekhi) with Claude, from idea to live product
-- **Customer success:** 50+ customer inquiries a day, 25% faster resolution, 100% order accuracy
+- **Customer experience:** 50+ customer inquiries a day, 25% faster resolution, 100% order accuracy
 - **Finance:** fixed-asset accounting in Oracle ERP (Renata PLC internship)
 
 ### Contact
